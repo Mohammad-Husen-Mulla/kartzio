@@ -1,0 +1,123 @@
+
+# =====================================
+# OS GENERATED FILES
+# =====================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =====================================
+# IDE CONFIGURATION
+# =====================================
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.settings/
+.classpath
+.project
+
+# =====================================
+# JAVA / SPRING BOOT
+# =====================================
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# =====================================
+# REACT / NODE.JS
+# =====================================
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+coverage/
+.nyc_output/
+
+# Package manager caches
+.npm/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =====================================
+# ENVIRONMENT VARIABLES / SECRETS
+# =====================================
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Spring Boot local secrets
+application-local.properties
+application-dev-local.properties
+application-prod-local.properties
+application-secret.properties
+
+# Certificates and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# =====================================
+# DATABASE / BACKUP FILES
+# =====================================
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.backup
+*.dump
+
+# =====================================
+# TEST REPORTS
+# =====================================
+surefire-reports/
+failsafe-reports/
+test-results/
+playwright-report/
+test-output/
+
+# =====================================
+# TEMPORARY FILES
+# =====================================
+*.tmp
+*.temp
+*.cache
+*.orig
+*.rej
+*.old
+
+# =====================================
+# APPLICATION LOGS
+# =====================================
+logs/
+log/
+
+# =====================================
+# DOCKER GENERATED DATA
+# =====================================
+docker-data/
+
