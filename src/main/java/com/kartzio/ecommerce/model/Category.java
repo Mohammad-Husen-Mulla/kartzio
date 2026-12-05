@@ -10,7 +10,7 @@ import lombok.*;
 @NoArgsConstructor
 @ToString
 @Entity
-public class category {
+public class Category {
 
     @Id
     private Long categoryId;
