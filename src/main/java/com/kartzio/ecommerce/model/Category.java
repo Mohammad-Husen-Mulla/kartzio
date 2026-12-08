@@ -16,4 +16,7 @@ public class Category {
     private Long categoryId;
     private String categoryName;
 
+    public Category(String categoryName) {
+        this.categoryName = categoryName;
+    }
 }
