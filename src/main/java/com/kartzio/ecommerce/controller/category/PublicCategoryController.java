@@ -1,4 +1,4 @@
-package com.kartzio.ecommerce.controller;
+package com.kartzio.ecommerce.controller.category;
 
 import com.kartzio.ecommerce.dto.CategoryResponseDTO;
 import com.kartzio.ecommerce.service.CategoryService;
@@ -11,11 +11,11 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/public/categories")
-public class CategoryPublicController {
+public class PublicCategoryController {
 
     private final CategoryService categoryService;
 
-    public CategoryPublicController(CategoryService categoryService) {
+    public PublicCategoryController(CategoryService categoryService) {
         this.categoryService = categoryService;
     }
 
