@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 import java.util.List;
 
 @RestController
-@RequestMapping("/api/public/categories/")
+@RequestMapping("/api/public/categories")
 public class CategoryPublicController {
 
     private final CategoryService categoryService;
