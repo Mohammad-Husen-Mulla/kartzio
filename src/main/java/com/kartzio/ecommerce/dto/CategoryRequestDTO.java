@@ -10,6 +10,5 @@ import lombok.Setter;
 @AllArgsConstructor
 @NoArgsConstructor
 public class CategoryRequestDTO {
-    private Long categoryId;
     private String categoryName;
 }
