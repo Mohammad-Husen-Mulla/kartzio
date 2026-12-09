@@ -2,6 +2,7 @@ package com.kartzio.ecommerce.exception;
 
 import com.kartzio.ecommerce.constants.MessageConstants;
 import com.kartzio.ecommerce.dto.ErrorResponseDTO;
+import com.kartzio.ecommerce.exception.category.CategoryNotFoundException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ControllerAdvice;
@@ -19,6 +20,16 @@ public class GlobalExceptionHandler {
                 HttpStatus.INTERNAL_SERVER_ERROR.value(),
                 MessageConstants.INTERNAL_SERVER_ERROR);
         return ResponseEntity.internalServerError().body(errorResponseDTO);
+    }
+
+    @ExceptionHandler(CategoryNotFoundException.class)
+    public ResponseEntity<ErrorResponseDTO> handleCategoryNotFoundException(Exception exception){
+
+        ErrorResponseDTO errorResponseDTO = generateErrorResponseDto(
+                HttpStatus.BAD_REQUEST.value(),
+                exception.getMessage());
+
+        return ResponseEntity.badRequest().body(errorResponseDTO);
     }
 
     private ErrorResponseDTO generateErrorResponseDto(int httpStatus, String message) {
